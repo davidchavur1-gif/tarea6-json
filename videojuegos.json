@@ -1,0 +1,38 @@
+[
+  {
+    "titulo": "Crash Bandicoot",
+    "desarrolladora": "Naughty Dog",
+    "año": 1996,
+    "portada": "https://upload.wikimedia.org/wikipedia/en/thumb/3/32/Crash_Bandicoot_Cover.png/220px-Crash_Bandicoot_Cover.png"
+  },
+  {
+    "titulo": "Super Mario Bros.",
+    "desarrolladora": "Nintendo",
+    "año": 1985,
+    "portada": "https://upload.wikimedia.org/wikipedia/en/thumb/0/03/Super_Mario_Bros._box.png/220px-Super_Mario_Bros._box.png"
+  },
+  {
+    "titulo": "Mario Kart 64",
+    "desarrolladora": "Nintendo",
+    "año": 1996,
+    "portada": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5b/MarioKart64box.jpg/220px-MarioKart64box.jpg"
+  },
+  {
+    "titulo": "Crash Bandicoot 2: Cortex Strikes Back",
+    "desarrolladora": "Naughty Dog",
+    "año": 1997,
+    "portada": "https://upload.wikimedia.org/wikipedia/en/thumb/3/38/Crash_Bandicoot_2_Cover.png/220px-Crash_Bandicoot_2_Cover.png"
+  },
+  {
+    "titulo": "Super Mario 64",
+    "desarrolladora": "Nintendo",
+    "año": 1996,
+    "portada": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6a/Super_Mario_64_box_cover.jpg/220px-Super_Mario_64_box_cover.jpg"
+  },
+  {
+    "titulo": "Crash Team Racing",
+    "desarrolladora": "Naughty Dog",
+    "año": 1999,
+    "portada": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c5/Crash_Team_Racing_US_box_art.jpg/220px-Crash_Team_Racing_US_box_art.jpg"
+  }
+]

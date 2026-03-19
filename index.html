@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎮 Videojuegos Clásicos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <h1>🎮 VIDEOJUEGOS CLÁSICOS</h1>
+    <p>Tabla dinámica cargada desde JSON</p>
+    <div class="pixel-bar">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+  </header>
+
+  <div class="table-wrapper">
+    <table id="tablaJuegos">
+      <thead>
+        <tr>
+          <th>Portada</th>
+          <th>Título</th>
+          <th>Desarrolladora</th>
+          <th>Año</th>
+        </tr>
+      </thead>
+      <tbody id="cuerpoTabla"></tbody>
+    </table>
+  </div>
+
+  <footer>
+    <p>DIGITECHFP &nbsp;|&nbsp; Lenguaje de Marcas &nbsp;|&nbsp; Tarea 6 &mdash; <span>JSON</span></p>
+  </footer>
+
+  <script>
+    const videojuegos = [
+      {
+        "titulo": "Crash Bandicoot",
+        "desarrolladora": "Naughty Dog",
+        "año": 1996,
+        "portada": "https://upload.wikimedia.org/wikipedia/en/thumb/3/32/Crash_Bandicoot_Cover.png/220px-Crash_Bandicoot_Cover.png"
+      },
+      {
+        "titulo": "Super Mario Bros.",
+        "desarrolladora": "Nintendo",
+        "año": 1985,
+        "portada": "https://upload.wikimedia.org/wikipedia/en/thumb/0/03/Super_Mario_Bros._box.png/220px-Super_Mario_Bros._box.png"
+      },
+      {
+        "titulo": "Mario Kart 64",
+        "desarrolladora": "Nintendo",
+        "año": 1996,
+        "portada": "https://upload.wikimedia.org/wikipedia/en/thumb/5/5b/MarioKart64box.jpg/220px-MarioKart64box.jpg"
+      },
+      {
+        "titulo": "Crash Bandicoot 2: Cortex Strikes Back",
+        "desarrolladora": "Naughty Dog",
+        "año": 1997,
+        "portada": "https://upload.wikimedia.org/wikipedia/en/thumb/3/38/Crash_Bandicoot_2_Cover.png/220px-Crash_Bandicoot_2_Cover.png"
+      },
+      {
+        "titulo": "Super Mario 64",
+        "desarrolladora": "Nintendo",
+        "año": 1996,
+        "portada": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6a/Super_Mario_64_box_cover.jpg/220px-Super_Mario_64_box_cover.jpg"
+      },
+      {
+        "titulo": "Crash Team Racing",
+        "desarrolladora": "Naughty Dog",
+        "año": 1999,
+        "portada": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c5/Crash_Team_Racing_US_box_art.jpg/220px-Crash_Team_Racing_US_box_art.jpg"
+      }
+    ];
+
+    function cargarTabla(datos) {
+      const tbody = document.getElementById('cuerpoTabla');
+      datos.forEach(juego => {
+        const fila = document.createElement('tr');
+
+        const tdPortada = document.createElement('td');
+        tdPortada.classList.add('portada');
+        const img = document.createElement('img');
+        img.src = juego.portada;
+        img.alt = 'Portada de ' + juego.titulo;
+        img.onerror = function () {
+          this.style.display = 'none';
+          tdPortada.textContent = '🎮';
+          tdPortada.style.fontSize = '36px';
+          tdPortada.style.textAlign = 'center';
+        };
+        tdPortada.appendChild(img);
+
+        const tdTitulo = document.createElement('td');
+        tdTitulo.classList.add('titulo');
+        tdTitulo.textContent = juego.titulo;
+
+        const tdDesarrolladora = document.createElement('td');
+        tdDesarrolladora.classList.add('desarrolladora');
+        tdDesarrolladora.textContent = juego.desarrolladora;
+
+        const tdAño = document.createElement('td');
+        tdAño.classList.add('año');
+        tdAño.textContent = juego.año;
+
+        fila.appendChild(tdPortada);
+        fila.appendChild(tdTitulo);
+        fila.appendChild(tdDesarrolladora);
+        fila.appendChild(tdAño);
+        tbody.appendChild(fila);
+      });
+    }
+
+    cargarTabla(videojuegos);
+  </script>
+
+</body>
+</html>
